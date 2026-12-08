@@ -10,7 +10,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am a Ph.D. candidate in Computer Technology at **Xiamen University**, advised by **Prof. Yanyun Qu**. Previously, I received my M.Eng. degree in Control Science and Engineering from **Hunan University** in 2022 (advised by **Prof. Shutao Li**) and my B.Eng. degree in Automation from **Nanchang University** in 2019.
+I am a Ph.D. candidate in Computer Technology at **Xiamen University**, advised by **Prof. Yanyun Qu**. Previously, I received my M.S. degree in Control Science and Engineering from **Hunan University** in 2022 (advised by **Prof. Shutao Li**) and my B.S. degree in Automation from **Nanchang University** in 2019.
 
 My research interests include **Computer Vision**, **Vision-Language Models**, **Open-Vocabulary Semantic Segmentation**, **Domain Generalization**, and **Multimodal Perception**. I have published **7 papers** in top-tier venues (**6 as first author**), including **5 CCF-A conferences** (CVPR, NeurIPS, AAAI × 2, ACM MM) and **2 CAS Q1 TOP journals** (IEEE TGRS, Pattern Recognition).
 
@@ -48,8 +48,8 @@ My research interests include **Computer Vision**, **Vision-Language Models**, *
 
 # 📖 Educations
 - *2023.09 – Present*: Ph.D. Candidate in Computer Technology, **Xiamen University** *(Advisor: Prof. Yanyun Qu)*.
-- *2019.09 – 2022.06*: M.Eng. in Control Science and Engineering, **Hunan University** *(Advisor: Prof. Shutao Li)*.
-- *2015.09 – 2019.06*: B.Eng. in Automation, **Nanchang University**.
+- *2019.09 – 2022.06*: M.S. in Control Science and Engineering, **Hunan University** *(Advisor: Prof. Shutao Li)*.
+- *2015.09 – 2019.06*: B.S. in Automation, **Nanchang University**.
 
 <span class='anchor' id='services'></span>
 
